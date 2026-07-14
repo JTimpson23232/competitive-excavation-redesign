@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jtimpson23232.github.io/competitive-excavation-redesign/sitemap.xml
